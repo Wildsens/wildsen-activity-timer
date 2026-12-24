@@ -1,0 +1,9 @@
+{
+  "id": "wildsen-activity-timer",
+  "name": "Wildsen Activity Timer",
+  "version": "1.5.0",
+  "minAppVersion": "1.5.0",
+  "description": "Track activities, use a focus timer, and save session durations in daily notes.",
+  "author": "Wildsen",
+  "isDesktopOnly": false
+}
