@@ -2,6 +2,8 @@
 
 Track your time right inside Obsidian. Start a timer, pause or resume it, and save the session into your daily note.
 
+![Activity Timer illustrated interface preview (demo data)](images/preview.svg)
+
 ## Quick start
 
 1. Install the plugin and enable it in Settings → Community plugins. The three install files are `main.js`, `manifest.json`, and `styles.css`.
